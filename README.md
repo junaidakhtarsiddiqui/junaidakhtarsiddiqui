@@ -1,47 +1,55 @@
-<a href="#"><img src="https://e0.pxfuel.com/wallpapers/121/813/desktop-wallpaper-luffy-one-piece-iphone-one-piece-aesthetic.jpg" width="100%" height="auto" alt="Berserk Cover Image"/></a>
+<h1 align="center">Hi, I'm Junaid Akhtar Siddiqui</h1>
+
 <p align="center">
-  <a href="https://twitter.com/dumbjunaid"><img width="32px" alt="Twitter" title="Twitter" src="https://i.imgur.com/bjecU9j.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.linkedin.com/in/junaid-siddiqui-5b47b71a4" alt="LinkedIn"><img width="32px" src="https://i.imgur.com/Ya6HbO0.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.facebook.com/junaidakhtarsiddiquii"><img width="32px" alt="Facebook" src="https://i.imgur.com/h3MP5JR.png"></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.instagram.com/junaidakhtarsiddiqui/"><img width="32px" alt="Instagram" src="https://i.imgur.com/UOFSxOn.png"/></a>
+  <b>Techno-functional product lead · Founder of <a href="https://etmania.com">Esports Tournament Mania</a> · Events Head at GameGround · LLM fine-tuner</b><br/>
+  Mumbai, India
 </p>
 
-<br/>
+<p align="center">
+  <a href="https://junaidakhtarsiddiqui.github.io"><img src="https://img.shields.io/badge/Portfolio-junaidakhtarsiddiqui.github.io-c6ff3d?style=for-the-badge&labelColor=0b0c0f" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/junaid-siddiqui-5b47b71a4/"><img src="https://img.shields.io/badge/LinkedIn-Junaid_Siddiqui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://etmania.com"><img src="https://img.shields.io/badge/ETM-etmania.com-ff5b37?style=for-the-badge&labelColor=0b0c0f" alt="etmania.com"/></a>
+  <a href="https://www.instagram.com/esportstournamentmania/"><img src="https://img.shields.io/badge/Instagram-@esportstournamentmania-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://junaidakhtarsiddiqui.github.io/resume/Junaid-Siddiqui-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-f2f0ea?style=for-the-badge&labelColor=0b0c0f" alt="Resume"/></a>
+</p>
+
+---
+
+I've spent 5+ years in product across fintech, data-privacy SaaS and esports. I write the PRD, wire the API, fine-tune the model, run the tournament and market it to players.
+
+### What I'm working on
+
+- 🎮 **[Esports Tournament Mania](https://etmania.com)**: the platform I founded in Aug 2024 for **players, organizers and brands**. It covers tournament infrastructure, player acquisition, organization and brand tools, esports media, data and insights, and Player Cards with live stats from 8 games.
+- 🏟️ **GameGround**: I run events across a gaming cafe chain with 7 locations and more opening.
+- 🤖 **Discord bots**: tournament registration, stats lookups, community moderation and an AI chat bot for esports servers.
+
+### AI and model fine-tuning
+
+| Model | Method | What it learned |
+|---|---|---|
+| Qwen-2.5-Coder-7B | SFT (QLoRA), 1,200 pairs | Turn plain-English questions into accurate PostgreSQL for a sales database |
+| Qwen-2.5-Coder-7B | DPO, 400 preference pairs | Prefer fast, indexed queries over `SELECT *` and made-up columns |
+| Gemma-2-9B | DPO | Write short, metric-backed bullets instead of wordy paragraphs |
+| Qwen-2.5-7B | RL (GRPO), DuckDB/SQLite sandbox | +1 reward only when the SQL runs and matches the right answer |
+| XGBoost | Trained from scratch, 25,000 logs | Flag accounts likely to churn 30 days ahead |
+
+### Selected projects
+
+- **[Agent Readiness Map](https://github.com/junaidakhtarsiddiqui/composio-agent-readiness-map)**: 100 apps across 10 categories, scored for how ready they are for AI-agent integrations. Audit accuracy went from 76% to 100% after verification.
+- **[World Military Statistics](https://github.com/junaidakhtarsiddiqui/world-military-statistics)**: an open data platform for global defence indicators, published as CSV, JSON and Parquet with a React visual layer.
+- **[One Piece Arc Analysis](https://github.com/junaidakhtarsiddiqui/One_Piece_Arc_Analysis)** · **[Restaurant review sentiment](https://github.com/junaidakhtarsiddiqui/sentiment-analysis-restaurant-review)** · **[Cartoonize](https://github.com/junaidakhtarsiddiqui/cartoonize)**: machine-learning experiments.
+
+### Toolkit
+
+**Product:** Jira · Confluence · Rally · PRDs · roadmaps · OKRs · A/B testing · Mixpanel<br/>
+**Build:** React · TypeScript · FastAPI · Supabase · PostgreSQL · Discord bots<br/>
+**AI and data:** SFT · QLoRA · DPO · GRPO · XGBoost · SQL · Tableau · Power BI · Alteryx
+
+### Stats
 
 <p>
-  
-I'm **Junaid**, a passionate machine learning engineer with a strong background in AI and a knack for solving complex problems using data-driven approaches.
-
-<div>
-<details>
-  <summary>🧑 More about me</summary>
-
-- 🤖 As an **AI enthusiast**, I thrive on building intelligent systems that can learn, adapt, and make informed decisions. My expertise lies in developing and deploying cutting-edge machine learning models and algorithms to extract valuable insights from vast amounts of data.
-
-- 🔬 With a solid foundation in data science, I excel in exploring and manipulating datasets, performing statistical analysis, and implementing predictive models. I believe in the power of data to drive meaningful insights and influence decision-making processes.
-
-- 💻 My GitHub repositories showcase my contributions to various machine learning projects, ranging from computer vision and natural language processing to recommendation systems and deep learning architectures. I'm always eager to collaborate and share knowledge with fellow developers, so feel free to explore and contribute to any of my projects.
-
-- 🌱 Constantly staying up to date with the latest advancements in the field, I actively engage in ongoing research and experimentation. I believe that the key to unlocking the full potential of AI lies in continuous learning and pushing the boundaries of what is possible.
-  
-- 🤔 I’m looking for help with **finding great developers to collab with**
-  
-- 📫 If you have any questions, collaboration proposals, or simply want to connect, feel free to reach out to me. I'm always excited to engage with like-minded individuals and contribute to the thriving machine learning community.
-
-- 💬 Ask me about Animes ✪ ω ✪ and Football⚽
-
-- 😄 Pronouns: He/Him
-
-</details>
-  
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=junaidakhtarsiddiqui&show_icons=true&hide_border=true&bg_color=0b0c0f&title_color=c6ff3d&icon_color=ff5b37&text_color=f2f0ea" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com/?user=junaidakhtarsiddiqui&hide_border=true&background=0b0c0f&ring=c6ff3d&fire=ff5b37&currStreakLabel=c6ff3d&sideLabels=f2f0ea&dates=a3a5ad&currStreakNum=f2f0ea&sideNums=f2f0ea" alt="GitHub streak"/>
 </p>
 
-## 🔥 Github Stats
-
-<a href=""><img align="right" width="38%" src="https://wallpapers.com/images/high/luffy-smile-and-punch-qve161dzlirrevq5.webp" alt="Luffy"/></a>
-
-  <a href="https://github.com/junaidakhtarsiddiqui"><img width="50%" src="https://github-readme-stats.vercel.app/api?username=junaidakhtarsiddiqui&theme=radical&title_color=ff3068"></a>
-  <a href="https://github.com/junaidakhtarsiddiqui"><img width="50%" src="http://github-readme-streak-stats.herokuapp.com/?user=junaidakhtarsiddiqui&theme=radical&date_format=M%20j%5B%2C%20Y%5D&ring=ff3068&fire=ff3068&sideNums=ff3068"></a>
+📫 Reach me at **junaidakhtarsiddiquii@gmail.com**. Happy to talk about product roles, esports events, gaming campaigns or fine-tuning, and always up for a chat about anime and football ⚽.
